@@ -1,1 +1,1 @@
-Welcome to the Lizzard wiki!
+Welcome to the Lizard wiki!
